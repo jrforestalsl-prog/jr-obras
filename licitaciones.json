@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T14:38:35Z",
+ "actualizado": "2026-11-29T14:43:49Z",
  "items": [
   {
    "titulo": "Obras de la operación asfalto 2024-2026 en el término municipal.",
@@ -54,21 +54,6 @@
    ],
    "estado": "PUB",
    "publicado": "2026-11-16"
-  },
-  {
-   "titulo": "Contrato mixto de obras de instalación y servicio de reparación de sistemas de climatización en edificios municipales",
-   "organismo": "Alcaldía del Ayuntamiento de Langreo",
-   "lugar": "Langreo, Asturias",
-   "importe": 179416.0,
-   "plazo": "2026-11-30",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ktMrtf23hFQ2wEhQbcAqug%3D%3D",
-   "cpv": [
-    "45331000",
-    "42511110",
-    "42512300"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-13"
   },
   {
    "titulo": "Suministro e instalación de un sistema de cámaras de tráfico en el municipio de Carreño",
@@ -138,21 +123,6 @@
    ],
    "estado": "PUB",
    "publicado": "2026-11-20"
-  },
-  {
-   "titulo": "Rehabilitación parcial de las antiguas escuelas de La Borbolla",
-   "organismo": "Alcaldía del Ayuntamiento de Llanes",
-   "lugar": "Llanes, Asturias",
-   "importe": 111558.07,
-   "plazo": "2026-12-03",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BBp07%2F3eN0YeIBJRHQiPkQ%3D%3D",
-   "cpv": [
-    "45000000",
-    "45261200",
-    "45260000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-13"
   },
   {
    "titulo": "Suministro de astilla forestal para el periodo de pruebas de la central de biomasa de la pereda",
@@ -767,6 +737,21 @@
    "publicado": "2026-11-26"
   },
   {
+   "titulo": "Contrato mixto de obras de instalación y servicio de reparación de sistemas de climatización en colegios de Langreo",
+   "organismo": "Alcaldía del Ayuntamiento de Langreo",
+   "lugar": "Langreo, Asturias",
+   "importe": 803057.52,
+   "plazo": "2026-12-18",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FBLQYnV15HScCF8sV%2BqtYA%3D%3D",
+   "cpv": [
+    "45331000",
+    "42512300",
+    "50730000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-28"
+  },
+  {
    "titulo": "Obras de ejecución subsidiaria para la retirada de los depósitos de la gasolinera de la calle Manuel Llaneza nº 28, por procedimiento abierto simplificado, con varios criterios de adjudicación",
    "organismo": "Concejalía Delegada de Urbanismo del Ayuntamiento de Gijón",
    "lugar": "Gijón, Asturias",
@@ -804,7 +789,7 @@
     "45240000"
    ],
    "estado": "PUB",
-   "publicado": "2026-11-27"
+   "publicado": "2026-11-28"
   },
   {
    "titulo": "Proyecto de mejora del aislamiento exterior edificio 2001 APA e instalación de placas fotovoltaicas para autoconsumo. P745_0. Cofinanciado por la Unión Europea mediante el Fondo Europeo de Desarrollo Regional (FEDER) 2021-2027.",
