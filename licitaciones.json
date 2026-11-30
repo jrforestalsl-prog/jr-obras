@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T14:43:49Z",
+ "actualizado": "2026-11-30T19:11:16Z",
  "items": [
   {
    "titulo": "Obras de la operación asfalto 2024-2026 en el término municipal.",
@@ -529,6 +529,34 @@
    ],
    "estado": "PUB",
    "publicado": "2026-11-27"
+  },
+  {
+   "titulo": "Actuaciones preventivas contra incendios interfaz urbano-forestal II en el concejo de Somiedo año 2026",
+   "organismo": "Alcaldía del Ayuntamiento de Somiedo",
+   "lugar": "Somiedo, Asturias",
+   "importe": 33539.99,
+   "plazo": "2026-12-13",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VBZbrgRH3Tc3vLk2DU2Ddg%3D%3D",
+   "cpv": [
+    "77312000",
+    "77340000",
+    "77341000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-28"
+  },
+  {
+   "titulo": "Actuaciones proyecto Life Human BEAR COEX 4 2026 concejo de Somiedo",
+   "organismo": "Alcaldía del Ayuntamiento de Somiedo",
+   "lugar": "Somiedo, Asturias",
+   "importe": 30099.52,
+   "plazo": "2026-12-14",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6tdoy%2BUSYnG2gkLQ8TeYKA%3D%3D",
+   "cpv": [
+    "77312000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-29"
   },
   {
    "titulo": "Suministro e instalación de diversos equipos con el fin de garantizar el funcionamiento de diversas instalaciones calefacción, climatización y ACS de los edificios del Ayuntamiento de Siero",
