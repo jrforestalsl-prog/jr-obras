@@ -1,60 +1,6 @@
 {
- "actualizado": "2026-11-30T19:11:16Z",
+ "actualizado": "2026-12-02T01:07:36Z",
  "items": [
-  {
-   "titulo": "Obras de la operación asfalto 2024-2026 en el término municipal.",
-   "organismo": "Alcaldía del Ayuntamiento de Villaviciosa de Odón",
-   "lugar": "Villaviciosa de Odón, Madrid",
-   "importe": 3338508.54,
-   "plazo": "2026-11-30",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XPb8Uo6wMXSkU02jNGj1Fw%3D%3D",
-   "cpv": [
-    "45230000",
-    "45233223",
-    "45233251"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-27"
-  },
-  {
-   "titulo": "Adquisición sucesiva de alimentación y arena de gato para las instalaciones de los centros de acogida de animales abandonados de los municipios de Tavernes de la Valldigna, Alcúdia y Alzira del Consorcio de la Ribera, y el transporte hasta las mismas.",
-   "organismo": "Presidencia del Consorci de la Ribera",
-   "lugar": "Alzira, Valencia/València",
-   "importe": 67731.65,
-   "plazo": "2026-11-30",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XxVSqMX19FPkY6rls5tG9A%3D%3D",
-   "cpv": [
-    "15713000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-19"
-  },
-  {
-   "titulo": "Suministro e instalacion de 3 conjuntos de parques biosaludables",
-   "organismo": "Alcaldía del Ayuntamiento de Ribadesella",
-   "lugar": "Ribadesella, RIBADESELLA/RIBESEYA, Asturias",
-   "importe": 26412.0,
-   "plazo": "2026-11-30",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6rWbsUJrWeuFlFRHfEzEaw%3D%3D",
-   "cpv": [
-    "37420000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-16"
-  },
-  {
-   "titulo": "Suministro de máquinas de tiness acuático en instalaciones adscritas al Patronato Deportivo Municipal",
-   "organismo": "Vicepresidencia del Patronato Deportivo Municipal de Siero",
-   "lugar": "Pola de Siero, Asturias",
-   "importe": 8930.0,
-   "plazo": "2026-11-30",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S30cy2zT4mzua%2Fi14w%2FPLA%3D%3D",
-   "cpv": [
-    "37420000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-16"
-  },
   {
    "titulo": "Suministro e instalación de un sistema de cámaras de tráfico en el municipio de Carreño",
    "organismo": "Alcaldía del Ayuntamiento de Carreño",
@@ -445,6 +391,21 @@
    "publicado": "2026-11-19"
   },
   {
+   "titulo": "Suministro e instalación de mobiliario, electrodomésticos y mobiliario metálico para los centros de formación de Avilés, Gijón, Langreo, Oviedo y oficina de servicios centrales del SEPEPA en Oviedo",
+   "organismo": "Servicio Público de Empleo del Principado de Asturias",
+   "lugar": "Oviedo",
+   "importe": 30552.66,
+   "plazo": "2026-12-11",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F3YfmwImtAl70UvEyYJSGw%3D%3D",
+   "cpv": [
+    "39100000",
+    "39700000",
+    "39130000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-30"
+  },
+  {
    "titulo": "Mantenimiento y obra de los espacios incluidos dentro del ámbito del Arco Medioambiental del Concejo de Gijón/Xixón, por lotes (2), por procedimiento abierto sujeto a regulación armonizada con varios criterios de valoración entre ellos criterios medioambientales",
    "organismo": "Junta de Gobierno del Ayuntamiento de Gijón",
    "lugar": "Gijón, Asturias",
@@ -485,21 +446,6 @@
    ],
    "estado": "PUB",
    "publicado": "2026-11-25"
-  },
-  {
-   "titulo": "Suministro e instalación de mobiliario, electrodomésticos y mobiliario metálico para los centros de formación de Avilés, Gijón, Langreo, Oviedo y oficina de servicios centrales del SEPEPA en Oviedo",
-   "organismo": "Servicio Público de Empleo del Principado de Asturias",
-   "lugar": "Oviedo",
-   "importe": 30552.66,
-   "plazo": "2026-12-11",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F3YfmwImtAl70UvEyYJSGw%3D%3D",
-   "cpv": [
-    "39100000",
-    "39700000",
-    "39130000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-24"
   },
   {
    "titulo": "Actuaciones preventivas contra incendios interfaz urbano-forestal. concejo de Somiedo. año 2026 valle del Pigüeña.",
@@ -724,6 +670,19 @@
    "publicado": "2026-11-24"
   },
   {
+   "titulo": "Suministro, instalación y puesta en servicio de tres estaciones anemométricas en el puerto de gijón",
+   "organismo": "Presidencia de la Autoridad Portuaria de Gijón",
+   "lugar": "Gijón, Asturias",
+   "importe": 39700.0,
+   "plazo": "2026-12-16",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YtNYZofpvXpVYjgxA4nMUw%3D%3D",
+   "cpv": [
+    "38120000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-30"
+  },
+  {
    "titulo": "Enajenación de un terreno de propiedad municipal, sin edificar, parque Comercial \"Ribera del Guadiana\" para la instalación de un uso terciario",
    "organismo": "Junta de Gobierno del Ayuntamiento de Villanueva de la Serena",
    "lugar": "Villanueva de la Serena, Badajoz",
@@ -793,6 +752,61 @@
    "publicado": "2026-11-27"
   },
   {
+   "titulo": "Ejecución de las obras definidas en el «Proyecto de ejecución de un paso elevado en el Camino de Santiago a su paso por la carretera N-643 en la parroquia de Santiago del Monte».",
+   "organismo": "Alcaldia del Ayuntamiento de Castrillón",
+   "lugar": "Castrillón, Santiago del Monte, Asturias",
+   "importe": 269416.07,
+   "plazo": "2026-12-21",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jnHj7oJaM41rSd8H4b2soA%3D%3D",
+   "cpv": [
+    "45221113"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-30"
+  },
+  {
+   "titulo": "Ejecución de las obras de instalación de un sistema de comunicaciones subterráneas y control ambiental en las galerías visitables de la mina.",
+   "organismo": "Dirección General de la Fundación Santa Bárbara",
+   "lugar": "La Ribera de Folgoso, León",
+   "importe": 109367.77,
+   "plazo": "2026-12-21",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mNNlNbVupWQwYTJJ03sHog%3D%3D",
+   "cpv": [
+    "45314000",
+    "45310000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-30"
+  },
+  {
+   "titulo": "Obras de mejora de instalaciones deportivas (canchas) en Barros y La Felguera",
+   "organismo": "Alcaldía del Ayuntamiento de Langreo",
+   "lugar": "Langreo, Asturias",
+   "importe": 83202.33,
+   "plazo": "2026-12-21",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=t81SUjCg7v8l5NjlNci%2BtA%3D%3D",
+   "cpv": [
+    "45233222",
+    "45233221",
+    "45233222"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-30"
+  },
+  {
+   "titulo": "Ejecución de las obras necesarias para el asfaltado de distintas calles de la localidad de Ribera del Fresno, calles Uno de Mayo, Doce de Octubre, Olivo y Tierno Galván",
+   "organismo": "Alcaldía del Ayuntamiento de Ribera del Fresno",
+   "lugar": "Ribera del Fresno",
+   "importe": 112686.53,
+   "plazo": "2026-12-21",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=k1EmmU0vY5rLIx6q1oPaMg%3D%3D",
+   "cpv": [
+    "45233222"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-30"
+  },
+  {
    "titulo": "[UT1] Arranque y excavación en roca mediante uso de explosivos en el proyecto de rehabilitación del espacio natural y restauración de pasivos ambientales afectados por la unidad de producción grupo Cerredo y su adecuación para los usos finales del suelo previstos, con cargo al Plan de Recuperación, Transformación y Resiliencia (PRTR), financiado por la Unión Europea-NextGenerationEU.",
    "organismo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
    "lugar": "Madrid, Asturias",
@@ -818,6 +832,19 @@
    ],
    "estado": "PUB",
    "publicado": "2026-11-28"
+  },
+  {
+   "titulo": "Suministro, instalación, programación y puesta en servicio de un sistema de control automático integral para el conjunto de equipos (prensa, carro elevador Convoyer y  secadoras) marca Milnor, ubicados en la lavandería del Área de Salud II Centro-Suroccidente, cabecera Oviedo,  del Servicio de Salud del Principado de Asturias",
+   "organismo": "Gerencia del Área Sanitaria IV del Servicio de Salud del Principado de Asturias",
+   "lugar": "Oviedo, Asturias",
+   "importe": 70247.93,
+   "plazo": "2027-01-04",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rXGmKWXXrpzgL1BHd3qjQA%3D%3D",
+   "cpv": [
+    "48921000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-11-30"
   },
   {
    "titulo": "Proyecto de mejora del aislamiento exterior edificio 2001 APA e instalación de placas fotovoltaicas para autoconsumo. P745_0. Cofinanciado por la Unión Europea mediante el Fondo Europeo de Desarrollo Regional (FEDER) 2021-2027.",
