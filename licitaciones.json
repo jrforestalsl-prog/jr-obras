@@ -1,50 +1,6 @@
 {
- "actualizado": "2026-12-11T23:21:20Z",
+ "actualizado": "2026-12-12T21:12:31Z",
  "items": [
-  {
-   "titulo": "Mantenimiento y obra de los espacios incluidos dentro del ámbito del Arco Medioambiental del Concejo de Gijón/Xixón, por lotes (2), por procedimiento abierto sujeto a regulación armonizada con varios criterios de valoración entre ellos criterios medioambientales",
-   "organismo": "Junta de Gobierno del Ayuntamiento de Gijón",
-   "lugar": "Gijón, Asturias",
-   "importe": 2461383.72,
-   "plazo": "2026-12-11",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OflTNrpd%2F0OAAM7L03kM8A%3D%3D",
-   "cpv": [
-    "77200000",
-    "45112700",
-    "77200000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-11"
-  },
-  {
-   "titulo": "Suministro e instalación de mobiliario, electrodomésticos y mobiliario metálico para los centros de formación de Avilés, Gijón, Langreo, Oviedo y oficina de servicios centrales del SEPEPA en Oviedo",
-   "organismo": "Servicio Público de Empleo del Principado de Asturias",
-   "lugar": "Oviedo",
-   "importe": 30552.66,
-   "plazo": "2026-12-11",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F3YfmwImtAl70UvEyYJSGw%3D%3D",
-   "cpv": [
-    "39100000",
-    "39700000",
-    "39130000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-01"
-  },
-  {
-   "titulo": "El servicio de limpieza en las instalaciones del Centro de Apoyo a la Integración de Penlés",
-   "organismo": "Fundación Comarcas Mineras para la Formación y Promoción del Empleo (FUCOMI)",
-   "lugar": "Turón-Mieres, Ujo  Mieres, Asturias",
-   "importe": 10080.0,
-   "plazo": "2026-12-11",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=y%2B6GPN0pX7FVq4S9zvaQpQ%3D%3D",
-   "cpv": [
-    "90900000",
-    "90911200"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-26"
-  },
   {
    "titulo": "Suministro e instalación de mobiliario y equipamiento para el Albergue Municipal de Villamayor en el Concejo de Piloña",
    "organismo": "Alcaldía del Ayuntamiento de Piloña",
@@ -170,19 +126,6 @@
    "publicado": "2026-11-27"
   },
   {
-   "titulo": "Contrato de obras para la ejecución de las obras incluidas en el proyecto técnico  \"Mejora de accesos a Magarín (Tineo)\", a adjudicar por procedimiento abierto simplificado sumario.",
-   "organismo": "Alcaldía del Ayuntamiento de Tineo",
-   "lugar": "Tineo, Asturias",
-   "importe": 78162.94,
-   "plazo": "2026-12-14",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SXVjQs98TwnLIx6q1oPaMg%3D%3D",
-   "cpv": [
-    "45233222"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-25"
-  },
-  {
    "titulo": "Asfaltado de un tramo de la calle Córdoba y camino de la Serrana, en el municipio de Villanueva del Arzobispo (Jaén).",
    "organismo": "Alcaldía del Ayuntamiento de Villanueva del Arzobispo",
    "lugar": "Villanueva del Arzobispo, Jaén",
@@ -194,21 +137,6 @@
    ],
    "estado": "PUB",
    "publicado": "2026-11-27"
-  },
-  {
-   "titulo": "Pavimentación de Viales en Cué y La Borbolla, por lotes",
-   "organismo": "Alcaldía del Ayuntamiento de Llanes",
-   "lugar": "Llanes, Asturias",
-   "importe": 135247.08,
-   "plazo": "2026-12-15",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bHZsmVhX33hxseVhcqrkhw%3D%3D",
-   "cpv": [
-    "45233222",
-    "45233253",
-    "45233223"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-11-25"
   },
   {
    "titulo": "Suministro e instalación de 4 cámaras de videovigilancia en Trasona, Solís, Molleda y Villa",
