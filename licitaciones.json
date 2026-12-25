@@ -1,20 +1,6 @@
 {
- "actualizado": "2026-12-24T14:55:28Z",
+ "actualizado": "2026-12-25T13:22:56Z",
  "items": [
-  {
-   "titulo": "suministro para la adquisición de una Mini-Cargadora Compacta Multiusos con implemento para desbrozar del ayuntamiento de Villaviciosa de Córdoba en El Vacar",
-   "organismo": "Alcaldía del Ayuntamiento de Villaviciosa de Córdoba",
-   "lugar": "Villaviciosa de Córdoba, Córdoba",
-   "importe": 66100.0,
-   "plazo": "2026-12-24",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a52kFXDLSpaAAM7L03kM8A%3D%3D",
-   "cpv": [
-    "43250000",
-    "16600000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-23"
-  },
   {
    "titulo": "CCompras_Acuerdo Marco para el suministro de lencería hospitalaria y ropa de paciente con destino a los centros del Servicio de Salud del Principado de Asturias",
    "organismo": "Servicio de Salud - Servicios Centrales",
@@ -31,6 +17,21 @@
    "publicado": "2026-12-17"
   },
   {
+   "titulo": "Suministro e instalación de casetas de salvamento, por procedimiento abierto, no sujeto a regulación armonizada, por lotes, con varios criterios de adjudicación",
+   "organismo": "Alcaldía del Ayuntamiento de Gijón",
+   "lugar": "Gijón, Asturias",
+   "importe": 177756.25,
+   "plazo": "2026-12-28",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=foodck%2BGly4tm4eBPtV6eQ%3D%3D",
+   "cpv": [
+    "44211000",
+    "45422100",
+    "44211100"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-11"
+  },
+  {
    "titulo": "Contrato Servicios de Gestión y Dinamización de  La Casa de la Juventud e Infancia y Gestión  del Refugio >Juvenil \"Cercado de la Rodela\" en el Municipio de Soto del Real (Madrid)",
    "organismo": "Alcaldía del Ayuntamiento de Soto del Real",
    "lugar": "Soto del Real (Madrid), Soto del Real, Madrid",
@@ -44,6 +45,19 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-22"
+  },
+  {
+   "titulo": "Apertura de pista de collado Traslafuente a majada de Xerra de Aves (Infiesto)",
+   "organismo": "Consejería de Medio Rural y Política Agraria",
+   "lugar": "Oviedo",
+   "importe": 79883.93,
+   "plazo": "2026-12-29",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bryQRnJRC%2BJ%2BF6L2uCfUWg%3D%3D",
+   "cpv": [
+    "45222000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-11"
   },
   {
    "titulo": "Suministro e instalación de módulos prefabricados de nueva planta para vestuarios y obra civil requerida para su puesta en funcionamiento.",
@@ -73,6 +87,19 @@
    "publicado": "2026-12-14"
   },
   {
+   "titulo": "C26/23  “Asfaltado Camiño da Costa, Rúa Florida, Rúa Santoña e Camiño Outeiro Balea”",
+   "organismo": "Junta de Gobierno del Ayuntamiento de Cangas",
+   "lugar": "Cangas, Pontevedra",
+   "importe": 110595.57,
+   "plazo": "2026-12-30",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FX6kZabltB3I8aL3PRS10Q%3D%3D",
+   "cpv": [
+    "45233222"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-10"
+  },
+  {
    "titulo": "Contrato del servicio de siega, desbroce y recogida en el Yacimiento de Gauzón.",
    "organismo": "Alcaldia del Ayuntamiento de Castrillón",
    "lugar": "Castrillón, Asturias",
@@ -97,6 +124,47 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-15"
+  },
+  {
+   "titulo": "Obras para la renaturalización del patio del Colegio Pumarín, de Gijón",
+   "organismo": "Consejería de Educación",
+   "lugar": "Oviedo, Asturias",
+   "importe": 79630.21,
+   "plazo": "2026-12-31",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lhcFEnt9O2g%2FbjW6njtWLw%3D%3D",
+   "cpv": [
+    "45260000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-14"
+  },
+  {
+   "titulo": "Contratación de las obras de reparación de diferentes caminos del término municipal de Gozón",
+   "organismo": "Alcaldía del Ayuntamiento de Gozón",
+   "lugar": "Luanco, Asturias",
+   "importe": 207650.08,
+   "plazo": "2026-12-31",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9b6YCrBSbyV9PLkba5eRog%3D%3D",
+   "cpv": [
+    "45233222",
+    "45233160",
+    "45233222"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-11"
+  },
+  {
+   "titulo": "Construcción, suministro, instalación y puesta en funcionamiento de un matadero modular para el sacrificio de ganado ovino y caprino, refrigeración y despiece de canales y procesamiento de caza mayor silvestre.",
+   "organismo": "Presidencia de la Asociación Red Asturiana de Desarrollo Rural",
+   "lugar": "Oviedo, Asturias",
+   "importe": 260083.15,
+   "plazo": "2026-12-31",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DiyBwXnChEEadbH3CysQuQ%3D%3D",
+   "cpv": [
+    "45213230"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-11"
   },
   {
    "titulo": "[UT1] Suministro de sistemas de generación solar, almacenamiento energético y generador eléctrico de GLP para la obra de optimización energética de la envolvente e instalaciones en el refugio de Brañagallones (Asturias), cofinanciado por el Fondo de Transición Justa de la Unión Europea.",
@@ -167,6 +235,19 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-15"
+  },
+  {
+   "titulo": "C26/24 “Mellora de infraestruturas e pavimentación en rúa Lirio”",
+   "organismo": "Junta de Gobierno del Ayuntamiento de Cangas",
+   "lugar": "Cangas, Pontevedra",
+   "importe": 154710.0,
+   "plazo": "2027-01-04",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=v3FzmulZfc59PLkba5eRog%3D%3D",
+   "cpv": [
+    "45233200"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-14"
   },
   {
    "titulo": "Suministro de una desbrozadora de brazo para el tractor de la nave municipal",
@@ -531,6 +612,21 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-15"
+  },
+  {
+   "titulo": "Contratación de la obra para la instalación fronteriza de control de mercancías (IFCM) en el puerto de Gijón.",
+   "organismo": "Consejo de Administración de la Autoridad Portuaria de Gijón",
+   "lugar": "Gijón, Asturias",
+   "importe": 5750000.0,
+   "plazo": "2027-01-20",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E50HL%2Bz9ohfIGlsa0Wad%2Bw%3D%3D",
+   "cpv": [
+    "45213250",
+    "45213200",
+    "45213000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-10"
   },
   {
    "titulo": "Servicio de mantenimiento integral de las instalaciones y equipos (no incluye el mantenimiento de los equipos de trasmisión de programas de televisión y radio) de Radiotelevisión del Principado de Asturias.",
