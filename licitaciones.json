@@ -1,36 +1,6 @@
 {
- "actualizado": "2026-12-28T15:43:06Z",
+ "actualizado": "2026-12-29T15:05:28Z",
  "items": [
-  {
-   "titulo": "CCompras_Acuerdo Marco para el suministro de lencería hospitalaria y ropa de paciente con destino a los centros del Servicio de Salud del Principado de Asturias",
-   "organismo": "Servicio de Salud - Servicios Centrales",
-   "lugar": "Oviedo, Asturias",
-   "importe": 5128671.22,
-   "plazo": "2026-12-28",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=i1Rru9X2%2Bkrua%2Fi14w%2FPLA%3D%3D",
-   "cpv": [
-    "39512000",
-    "39512100",
-    "39516120"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-17"
-  },
-  {
-   "titulo": "Suministro e instalación de casetas de salvamento, por procedimiento abierto, no sujeto a regulación armonizada, por lotes, con varios criterios de adjudicación",
-   "organismo": "Alcaldía del Ayuntamiento de Gijón",
-   "lugar": "Gijón, Asturias",
-   "importe": 177756.25,
-   "plazo": "2026-12-28",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=foodck%2BGly4tm4eBPtV6eQ%3D%3D",
-   "cpv": [
-    "44211000",
-    "45422100",
-    "44211100"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-11"
-  },
   {
    "titulo": "Contrato Servicios de Gestión y Dinamización de  La Casa de la Juventud e Infancia y Gestión  del Refugio >Juvenil \"Cercado de la Rodela\" en el Municipio de Soto del Real (Madrid)",
    "organismo": "Alcaldía del Ayuntamiento de Soto del Real",
@@ -319,6 +289,19 @@
    "publicado": "2026-12-15"
   },
   {
+   "titulo": "Obras denominadas Suministro e Instalación de Pantalán Flotante en la playa de Barnuevo - Santiago de la Ribera - San Javier - Murcia",
+   "organismo": "Alcaldia del Ayuntamiento de San Javier",
+   "lugar": "San Javier, Santiago de la Ribera, Región de Murcia",
+   "importe": 79731.31,
+   "plazo": "2027-01-11",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R9MNiySRbuSAAM7L03kM8A%3D%3D",
+   "cpv": [
+    "45241100"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-28"
+  },
+  {
    "titulo": "[UT1] Suministro de aislamientos para la obra de optimización energética de la envolvente e instalaciones en el refugio de Brañagallones (Asturias), cofinanciado por el Fondo de Transición Justa de la Unión Europea.",
    "organismo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
    "lugar": "Madrid, Asturias",
@@ -359,19 +342,6 @@
    "publicado": "2026-12-21"
   },
   {
-   "titulo": "Obras denominadas Suministro e Instalación de Pantalán Flotante en la playa de Barnuevo - Santiago de la Ribera - San Javier - Murcia",
-   "organismo": "Alcaldia del Ayuntamiento de San Javier",
-   "lugar": "San Javier, Santiago de la Ribera, Región de Murcia",
-   "importe": 79731.31,
-   "plazo": "2027-01-11",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R9MNiySRbuSAAM7L03kM8A%3D%3D",
-   "cpv": [
-    "45241100"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-21"
-  },
-  {
    "titulo": "Obras de mantenimiento y conservación de los viarios municipales mediante la realización de trabajos de rebacheo, saneo y reparación puntual de pavimentos",
    "organismo": "Junta de Gobierno del Ayuntamiento de Villaviciosa",
    "lugar": "Villaviciosa, Asturias",
@@ -396,6 +366,33 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-15"
+  },
+  {
+   "titulo": "El objeto del contrato es el suministro con instalación de contenedores semisoterrados para la recogida selectiva de residuos en la villa de Grau/Grado, de conformidad con lo establecido en el presente pliego y el pliego de cláusulas administrativas particulares.",
+   "organismo": "Junta de Gobierno del Ayuntamiento de Grado",
+   "lugar": "Grado, Asturias",
+   "importe": 103600.0,
+   "plazo": "2027-01-12",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QE89Mu7AjOKTylGzYmBF9Q%3D%3D",
+   "cpv": [
+    "34928480",
+    "44613800"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-28"
+  },
+  {
+   "titulo": "Servicio de actividades de estimulación psico-sensorial en el medio acuático y actividades de deporte multifuncional a personas adultas con discapacidad en el Centro de Adultos La Arboleya, centro perteneciente a la Fundación FASAD, M.P.",
+   "organismo": "Fundación Asturiana de Atención y Protección a Personas con Discapacidades y o Dependencias (FASAD) M.P.",
+   "lugar": "Oviedo, Asturias",
+   "importe": 23570.0,
+   "plazo": "2027-01-12",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OgZsOhRBobzLIx6q1oPaMg%3D%3D",
+   "cpv": [
+    "92620000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-28"
   },
   {
    "titulo": "Rehabilitación, instalación y acondicionamiento de áreas de juegos infantiles de Pola de Lena.",
@@ -504,6 +501,19 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-17"
+  },
+  {
+   "titulo": "Obras de reforma del parque del Pelambre para la creación de un espacio público de multiactividades",
+   "organismo": "Junta de Gobierno del Ayuntamiento de Villaviciosa",
+   "lugar": "Villaviciosa, Asturias",
+   "importe": 79676.88,
+   "plazo": "2027-01-13",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=V%2FeVj2t2Mxt%2FR5QFTlaM4A%3D%3D",
+   "cpv": [
+    "45233200"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-28"
   },
   {
    "titulo": "Obras de renovación de pavimentos en varias calles de Oviedo-inversiones sostenibles",
@@ -629,6 +639,19 @@
    "publicado": "2026-12-10"
   },
   {
+   "titulo": "Construcción pista de atletismo. Fase I pista y edificio auxiliar",
+   "organismo": "Junta de Gobierno del Ayuntamiento de Corvera de Asturias",
+   "lugar": "Corvera, Asturias",
+   "importe": 945779.16,
+   "plazo": "2027-01-25",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=orTTSDDFUR3i0Kd8%2Brcp6w%3D%3D",
+   "cpv": [
+    "45212200"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-28"
+  },
+  {
    "titulo": "Servicio de mantenimiento integral de las instalaciones y equipos (no incluye el mantenimiento de los equipos de trasmisión de programas de televisión y radio) de Radiotelevisión del Principado de Asturias.",
    "organismo": "Dirección General de Radiotelevisión del Principado de Asturias, S.A. Unipersonal",
    "lugar": "Gijón, Asturias",
@@ -657,6 +680,21 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-23"
+  },
+  {
+   "titulo": "Ejecución de los aprovechamientos maderables en montes propiedad del Ayuntamiento de Gijón/Xixón. Parroquias de Serín, Caldones y Baldornón, por procedimiento abierto, no sujeto a regulación armonizada, con un único criterio de adjudicación",
+   "organismo": "Concejalía Delegada de Hacienda del Ayuntamiento de Gijón",
+   "lugar": "Gijón, Asturias",
+   "importe": 56733.74,
+   "plazo": "2027-01-27",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xu2r4lCdAi07%2B9FIQYNjeQ%3D%3D",
+   "cpv": [
+    "03400000",
+    "03400000",
+    "03400000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-28"
   },
   {
    "titulo": "OC-O-26004; 51.1069/26 Estabilización del talud en la autovía A-8 en el pk 454+500 (Querúas). Provincia de Asturias.38-O-50175",
