@@ -1,34 +1,6 @@
 {
- "actualizado": "2026-12-29T15:05:28Z",
+ "actualizado": "2026-12-30T14:55:53Z",
  "items": [
-  {
-   "titulo": "Contrato Servicios de Gestión y Dinamización de  La Casa de la Juventud e Infancia y Gestión  del Refugio >Juvenil \"Cercado de la Rodela\" en el Municipio de Soto del Real (Madrid)",
-   "organismo": "Alcaldía del Ayuntamiento de Soto del Real",
-   "lugar": "Soto del Real (Madrid), Soto del Real, Madrid",
-   "importe": 254995.71,
-   "plazo": "2026-12-29",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HFg8mLui7fAUqXM96WStVA%3D%3D",
-   "cpv": [
-    "92000000",
-    "55210000",
-    "80540000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-22"
-  },
-  {
-   "titulo": "Apertura de pista de collado Traslafuente a majada de Xerra de Aves (Infiesto)",
-   "organismo": "Consejería de Medio Rural y Política Agraria",
-   "lugar": "Oviedo",
-   "importe": 79883.93,
-   "plazo": "2026-12-29",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bryQRnJRC%2BJ%2BF6L2uCfUWg%3D%3D",
-   "cpv": [
-    "45222000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-11"
-  },
   {
    "titulo": "Suministro e instalación de módulos prefabricados de nueva planta para vestuarios y obra civil requerida para su puesta en funcionamiento.",
    "organismo": "Junta de Gobierno del Ayuntamiento de Riosa",
@@ -55,19 +27,6 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-14"
-  },
-  {
-   "titulo": "C26/23  “Asfaltado Camiño da Costa, Rúa Florida, Rúa Santoña e Camiño Outeiro Balea”",
-   "organismo": "Junta de Gobierno del Ayuntamiento de Cangas",
-   "lugar": "Cangas, Pontevedra",
-   "importe": 110595.57,
-   "plazo": "2026-12-30",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FX6kZabltB3I8aL3PRS10Q%3D%3D",
-   "cpv": [
-    "45233222"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-10"
   },
   {
    "titulo": "Contrato del servicio de siega, desbroce y recogida en el Yacimiento de Gauzón.",
@@ -119,19 +78,6 @@
     "45233222",
     "45233160",
     "45233222"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-11"
-  },
-  {
-   "titulo": "Construcción, suministro, instalación y puesta en funcionamiento de un matadero modular para el sacrificio de ganado ovino y caprino, refrigeración y despiece de canales y procesamiento de caza mayor silvestre.",
-   "organismo": "Presidencia de la Asociación Red Asturiana de Desarrollo Rural",
-   "lugar": "Oviedo, Asturias",
-   "importe": 260083.15,
-   "plazo": "2026-12-31",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DiyBwXnChEEadbH3CysQuQ%3D%3D",
-   "cpv": [
-    "45213230"
    ],
    "estado": "PUB",
    "publicado": "2026-12-11"
@@ -368,6 +314,19 @@
    "publicado": "2026-12-15"
   },
   {
+   "titulo": "Servicio de actividades de estimulación psico-sensorial en el medio acuático y actividades de deporte multifuncional a personas adultas con discapacidad en el Centro de Adultos La Arboleya, centro perteneciente a la Fundación FASAD, M.P.",
+   "organismo": "Fundación Asturiana de Atención y Protección a Personas con Discapacidades y o Dependencias (FASAD) M.P.",
+   "lugar": "Oviedo, Asturias",
+   "importe": 23570.0,
+   "plazo": "2027-01-12",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OgZsOhRBobzLIx6q1oPaMg%3D%3D",
+   "cpv": [
+    "92620000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
+  },
+  {
    "titulo": "El objeto del contrato es el suministro con instalación de contenedores semisoterrados para la recogida selectiva de residuos en la villa de Grau/Grado, de conformidad con lo establecido en el presente pliego y el pliego de cláusulas administrativas particulares.",
    "organismo": "Junta de Gobierno del Ayuntamiento de Grado",
    "lugar": "Grado, Asturias",
@@ -377,19 +336,6 @@
    "cpv": [
     "34928480",
     "44613800"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-28"
-  },
-  {
-   "titulo": "Servicio de actividades de estimulación psico-sensorial en el medio acuático y actividades de deporte multifuncional a personas adultas con discapacidad en el Centro de Adultos La Arboleya, centro perteneciente a la Fundación FASAD, M.P.",
-   "organismo": "Fundación Asturiana de Atención y Protección a Personas con Discapacidades y o Dependencias (FASAD) M.P.",
-   "lugar": "Oviedo, Asturias",
-   "importe": 23570.0,
-   "plazo": "2027-01-12",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OgZsOhRBobzLIx6q1oPaMg%3D%3D",
-   "cpv": [
-    "92620000"
    ],
    "estado": "PUB",
    "publicado": "2026-12-28"
@@ -503,6 +449,34 @@
    "publicado": "2026-12-17"
   },
   {
+   "titulo": "Servicio de jardinería para diversos centros e institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas.",
+   "organismo": "Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+   "lugar": "Madrid, España, Pontevedra, Principado de Asturias",
+   "importe": 379476.0,
+   "plazo": "2027-01-13",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CNCU555OqEH%2B3JAijKO%2Bkg%3D%3D",
+   "cpv": [
+    "77311000",
+    "90911200",
+    "90911200"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
+  },
+  {
+   "titulo": "El objeto del contrato es la ejecución de las obras correspondientes al Proyecto para Renovación de la red de abastecimiento de la Avda. del Pontón, 3-21 (Salas - Asturias), redactado por el Ingeniero de Caminos, Canales y Puertos Gonzalo Galán Seijo con fecha 2 de febrero de 2026 y aprobado por Decreto de Alcaldía nº 2026-0969, de 25 de noviembre de 2026.",
+   "organismo": "Alcaldía del Ayuntamiento de Salas",
+   "lugar": "Salas, SALAS, Asturias",
+   "importe": 53253.74,
+   "plazo": "2027-01-13",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BdEnKBswYK07u6%2B%2FR7DUoA%3D%3D",
+   "cpv": [
+    "45231300"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-28"
+  },
+  {
    "titulo": "Obras de reforma del parque del Pelambre para la creación de un espacio público de multiactividades",
    "organismo": "Junta de Gobierno del Ayuntamiento de Villaviciosa",
    "lugar": "Villaviciosa, Asturias",
@@ -542,6 +516,36 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-17"
+  },
+  {
+   "titulo": "Obras de instalación de alumbrado público en la prolongación de la Calle Marcelino Camacho y Camino de Sotiello a Porceyo de Gijón, por procedimiento abierto simplificado abreviado con varios criterios de adjudicación",
+   "organismo": "Concejalía Delegada de Infraestructuras Urbanas y Rurales del Ayuntamiento de Gijón",
+   "lugar": "Gijón, Asturias",
+   "importe": 44853.3,
+   "plazo": "2027-01-15",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=h04k1TjbzbQkJPJS%2BPS9vg%3D%3D",
+   "cpv": [
+    "45316000",
+    "31527200",
+    "45316100"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
+  },
+  {
+   "titulo": "Servicio de limpieza en el Instituto Social de la Marina de Asturias",
+   "organismo": "Instituto Social de la Marina -Dirección Provincial de Asturias",
+   "lugar": "Gijón, Asturias",
+   "importe": 95400.0,
+   "plazo": "2027-01-18",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=960zJ5H%2FyEYkJPJS%2BPS9vg%3D%3D",
+   "cpv": [
+    "90919200",
+    "90911300",
+    "77311000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
   },
   {
    "titulo": "Obras del Plan de caminos municipal de Villaviciosa 2026",
@@ -585,6 +589,49 @@
    "publicado": "2026-12-18"
   },
   {
+   "titulo": "Infraestructura y obra instalacion fotovoltaica AgroSOL",
+   "organismo": "Presidencia de la Comisión Ejecutiva del Consorcio para las Estrategias de Desarrollo de la Ribera de Navarra (Consorcio EDER)",
+   "lugar": "",
+   "importe": 47000.0,
+   "plazo": "2027-01-18",
+   "enlace": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612231352468F906E3C",
+   "cpv": [
+    "45310000",
+    "09331200",
+    "09332000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
+  },
+  {
+   "titulo": "Obras de renovación de pavimentación de calzada en varias calles de Gijón, por procedimiento abierto simplificado, con varios criterios de adjudicación",
+   "organismo": "Alcaldía del Ayuntamiento de Gijón",
+   "lugar": "Gijón, Asturias",
+   "importe": 274349.48,
+   "plazo": "2027-01-19",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4NSpReYPTkPE6P%2FuLemXRw%3D%3D",
+   "cpv": [
+    "45233140"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
+  },
+  {
+   "titulo": "Suministro, instalación y puesta en funcionamiento de una nueva plataforma de virtualización, almacenamiento y copia de seguridad para la actualización del centro de proceso de datos (CPD)",
+   "organismo": "Consejo de Administración de la Empresa Municipal de Servicios de Medio Ambiente Urbano de Gijón (EMULSA)",
+   "lugar": "Gijón, Asturias",
+   "importe": 205500.0,
+   "plazo": "2027-01-19",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BS20qNi8ivP%2B3JAijKO%2Bkg%3D%3D",
+   "cpv": [
+    "48820000",
+    "72250000",
+    "30200000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
+  },
+  {
    "titulo": "Obras de adecuación del entorno de la playa verde el Rinconín, Gijón, por procedimiento abierto, no sujeto a regulación armonizada, con varios criterios de adjudicación.",
    "organismo": "Junta de Gobierno del Ayuntamiento de Gijón",
    "lugar": "Gijón, Asturias",
@@ -624,21 +671,6 @@
    "publicado": "2026-12-15"
   },
   {
-   "titulo": "Contratación de la obra para la instalación fronteriza de control de mercancías (IFCM) en el puerto de Gijón.",
-   "organismo": "Consejo de Administración de la Autoridad Portuaria de Gijón",
-   "lugar": "Gijón, Asturias",
-   "importe": 5750000.0,
-   "plazo": "2027-01-20",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E50HL%2Bz9ohfIGlsa0Wad%2Bw%3D%3D",
-   "cpv": [
-    "45213250",
-    "45213200",
-    "45213000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-10"
-  },
-  {
    "titulo": "Construcción pista de atletismo. Fase I pista y edificio auxiliar",
    "organismo": "Junta de Gobierno del Ayuntamiento de Corvera de Asturias",
    "lugar": "Corvera, Asturias",
@@ -665,6 +697,21 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-23"
+  },
+  {
+   "titulo": "Servicio de toma de muestras, análisis, mediciones e informes procedentes de instalaciones industriales",
+   "organismo": "Consejería de Movilidad, Medio Ambiente y Gestión de Emergencias del Principado de Asturias",
+   "lugar": "Oviedo",
+   "importe": 60000.0,
+   "plazo": "2027-01-26",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jYjncaig3ufyoM4us5k4vw%3D%3D",
+   "cpv": [
+    "90714500",
+    "90714500",
+    "90714500"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
   },
   {
    "titulo": "Obras de digitalización de las instalaciones de abastecimiento del concejo de Laviana, fase 2",
@@ -697,6 +744,21 @@
    "publicado": "2026-12-28"
   },
   {
+   "titulo": "Ejecución de las obras de \"Mejora de varios viales en el concejo de Las Regueras, 2ª fase",
+   "organismo": "Junta de Gobierno Local del Ayuntamiento de Las Regueras",
+   "lugar": "Las Regueras, Asturias",
+   "importe": 256019.31,
+   "plazo": "2027-01-28",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ao6GfGXk3k%2BcCF8sV%2BqtYA%3D%3D",
+   "cpv": [
+    "45233142",
+    "45233222",
+    "45233142"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
+  },
+  {
    "titulo": "OC-O-26004; 51.1069/26 Estabilización del talud en la autovía A-8 en el pk 454+500 (Querúas). Provincia de Asturias.38-O-50175",
    "organismo": "Dirección General de Carreteras",
    "lugar": "Madrid, Principado de Asturias",
@@ -708,6 +770,19 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-21"
+  },
+  {
+   "titulo": "Sistema dinámico de adquisición para la adquisición de astilla forestal con destino a la central de biomasa la pereda",
+   "organismo": "Hulleras del Norte S.A.",
+   "lugar": "Oviedo, Principado de Asturias",
+   "importe": 64283520.0,
+   "plazo": "2028-12-29",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=I0L%2BXokuquKAAM7L03kM8A%3D%3D",
+   "cpv": [
+    "09111400"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-29"
   },
   {
    "titulo": "Institución del sistema dinámico de adquisición para el suministro, instalación, puesta en funcionamiento y suministro de repuestos de estaciones de contenedores soterrados destinados a la recogida de residuos en el municipio de Gijón durante cuatro años",
