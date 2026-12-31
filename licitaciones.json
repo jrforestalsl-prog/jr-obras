@@ -1,33 +1,6 @@
 {
- "actualizado": "2026-12-30T14:55:53Z",
+ "actualizado": "2026-12-31T14:02:21Z",
  "items": [
-  {
-   "titulo": "Suministro e instalación de módulos prefabricados de nueva planta para vestuarios y obra civil requerida para su puesta en funcionamiento.",
-   "organismo": "Junta de Gobierno del Ayuntamiento de Riosa",
-   "lugar": "Riosa, Asturias",
-   "importe": 126213.19,
-   "plazo": "2026-12-30",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9X1LdKnlHbZ%2FP7lJ7Fu0SA%3D%3D",
-   "cpv": [
-    "44211100"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-15"
-  },
-  {
-   "titulo": "Suministro e Instalación de Nuevo Equipamiento para El Regueral",
-   "organismo": "Alcaldía del Ayuntamiento de Carreño",
-   "lugar": "Candás, Asturias",
-   "importe": 47000.0,
-   "plazo": "2026-12-30",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WnZmW4qAHjGcTfjQf3USOg%3D%3D",
-   "cpv": [
-    "32344240",
-    "32224000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-14"
-  },
   {
    "titulo": "Contrato del servicio de siega, desbroce y recogida en el Yacimiento de Gauzón.",
    "organismo": "Alcaldia del Ayuntamiento de Castrillón",
@@ -66,21 +39,6 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-14"
-  },
-  {
-   "titulo": "Contratación de las obras de reparación de diferentes caminos del término municipal de Gozón",
-   "organismo": "Alcaldía del Ayuntamiento de Gozón",
-   "lugar": "Luanco, Asturias",
-   "importe": 207650.08,
-   "plazo": "2026-12-31",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9b6YCrBSbyV9PLkba5eRog%3D%3D",
-   "cpv": [
-    "45233222",
-    "45233160",
-    "45233222"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-11"
   },
   {
    "titulo": "[UT1] Suministro de sistemas de generación solar, almacenamiento energético y generador eléctrico de GLP para la obra de optimización energética de la envolvente e instalaciones en el refugio de Brañagallones (Asturias), cofinanciado por el Fondo de Transición Justa de la Unión Europea.",
@@ -461,7 +419,7 @@
     "90911200"
    ],
    "estado": "PUB",
-   "publicado": "2026-12-29"
+   "publicado": "2026-12-30"
   },
   {
    "titulo": "El objeto del contrato es la ejecución de las obras correspondientes al Proyecto para Renovación de la red de abastecimiento de la Avda. del Pontón, 3-21 (Salas - Asturias), redactado por el Ingeniero de Caminos, Canales y Puertos Gonzalo Galán Seijo con fecha 2 de febrero de 2026 y aprobado por Decreto de Alcaldía nº 2026-0969, de 25 de noviembre de 2026.",
@@ -516,6 +474,49 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-17"
+  },
+  {
+   "titulo": "Mantenimiento y conservación de instalaciones ubicadas en diversas dependencias municipales del Ayuntamiento de Llanes, en los siguientes lotes: Lote 1 (Equipos de Elevación), Lote 2 (Sistemas de Calefacción-ACS y Climatización) y Lote 3 (Sistemas de Alarmas).",
+   "organismo": "Alcaldía del Ayuntamiento de Llanes",
+   "lugar": "Llanes, Asturias",
+   "importe": 64300.0,
+   "plazo": "2027-01-14",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2jQVoomZ1AJxseVhcqrkhw%3D%3D",
+   "cpv": [
+    "50750000",
+    "50720000",
+    "50730000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-30"
+  },
+  {
+   "titulo": "El servicio integral de la limpieza de los cuatro aparcamientos de gestión municipal (tres de la entidad local y uno por convenio con el Centro Cultural Niemeyer), de las oficinas de RUASA y de los espacios comunes de los edificios de jóvenes de La Luz gestionados por RUASA. El plazo de ejecución es de 2 años y no se prevén prórrogas.",
+   "organismo": "Consejo de Administración de Rehabilitaciones Urbanas Avilés S.A.U.",
+   "lugar": "Avilés - Principado de Asturias, Asturias",
+   "importe": 98843.45,
+   "plazo": "2027-01-14",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FC5rhtnGL%2FY2wEhQbcAqug%3D%3D",
+   "cpv": [
+    "90910000",
+    "90910000",
+    "90910000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-30"
+  },
+  {
+   "titulo": "El contrato que en base al presente pliego se realice, tendrá por objeto el suministro e\ninstalación de tobogán acuático, para la piscina ubicada en el Polideportivo Municipal de\nRibera Baja/ Erriberabetia, sito en la C/ Francisco de Echanove nº 10 de Ribabellosa.",
+   "organismo": "Ayuntamiento de Ribera Baja -Alcaldía",
+   "lugar": "",
+   "importe": 89500.0,
+   "plazo": "2027-01-14",
+   "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777201/es_doc/index.html",
+   "cpv": [
+    "43324100"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-30"
   },
   {
    "titulo": "Obras de instalación de alumbrado público en la prolongación de la Calle Marcelino Camacho y Camino de Sotiello a Porceyo de Gijón, por procedimiento abierto simplificado abreviado con varios criterios de adjudicación",
@@ -602,6 +603,19 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-29"
+  },
+  {
+   "titulo": "contratación de las obras de reparación de camino de Ordinales, parroquia de Sanmartino",
+   "organismo": "Alcaldía del Ayuntamiento de Siero",
+   "lugar": "Pola de Siero (Principado de Asturias), Asturias",
+   "importe": 173226.49,
+   "plazo": "2027-01-19",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IMspkxwJIKm7JOCXkOhcDg%3D%3D",
+   "cpv": [
+    "45233140"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-30"
   },
   {
    "titulo": "Obras de renovación de pavimentación de calzada en varias calles de Gijón, por procedimiento abierto simplificado, con varios criterios de adjudicación",
@@ -757,6 +771,21 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-29"
+  },
+  {
+   "titulo": "Suministro e instalación de mini pista deportiva, calistenia y juegos infantiles en varios parques de la ciudad.",
+   "organismo": "Junta de Gobierno del Ayuntamiento de Gijón",
+   "lugar": "Gijón, Asturias",
+   "importe": 508264.46,
+   "plazo": "2027-01-29",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gAK2pb%2FyVIfLIx6q1oPaMg%3D%3D",
+   "cpv": [
+    "37535200",
+    "37535200",
+    "37535200"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-30"
   },
   {
    "titulo": "OC-O-26004; 51.1069/26 Estabilización del talud en la autovía A-8 en el pk 454+500 (Querúas). Provincia de Asturias.38-O-50175",
