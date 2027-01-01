@@ -1,45 +1,6 @@
 {
- "actualizado": "2026-12-31T14:02:21Z",
+ "actualizado": "2027-01-01T14:18:41Z",
  "items": [
-  {
-   "titulo": "Contrato del servicio de siega, desbroce y recogida en el Yacimiento de Gauzón.",
-   "organismo": "Alcaldia del Ayuntamiento de Castrillón",
-   "lugar": "Castrillón, Asturias",
-   "importe": 50000.0,
-   "plazo": "2026-12-31",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uH7DotrutMvzAq95uGTrDQ%3D%3D",
-   "cpv": [
-    "77312000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-16"
-  },
-  {
-   "titulo": "Suministro de una máquina pisapistas para la Estación Invernal y de Montaña Valgrande-Pajares",
-   "organismo": "Consejería de Cultura, Política Llingüística y Deporte",
-   "lugar": "Oviedo, Asturias",
-   "importe": 75000.0,
-   "plazo": "2026-12-31",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oKWdpgBG48xQFSeKCRun4Q%3D%3D",
-   "cpv": [
-    "43313100"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-15"
-  },
-  {
-   "titulo": "Obras para la renaturalización del patio del Colegio Pumarín, de Gijón",
-   "organismo": "Consejería de Educación",
-   "lugar": "Oviedo, Asturias",
-   "importe": 79630.21,
-   "plazo": "2026-12-31",
-   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lhcFEnt9O2g%2FbjW6njtWLw%3D%3D",
-   "cpv": [
-    "45260000"
-   ],
-   "estado": "PUB",
-   "publicado": "2026-12-14"
-  },
   {
    "titulo": "[UT1] Suministro de sistemas de generación solar, almacenamiento energético y generador eléctrico de GLP para la obra de optimización energética de la envolvente e instalaciones en el refugio de Brañagallones (Asturias), cofinanciado por el Fondo de Transición Justa de la Unión Europea.",
    "organismo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
@@ -786,6 +747,36 @@
    ],
    "estado": "PUB",
    "publicado": "2026-12-30"
+  },
+  {
+   "titulo": "Drenaje sostenible y renaturalización de los arroyos orientales (Pedregal, Cuartel, Alosei y Manzana) del núclo de Villaviciosa, a su paso por el término municipal de Villaviciosa (Asturias)",
+   "organismo": "Dirección General del Agua",
+   "lugar": "Madrid, Asturias",
+   "importe": 5534476.41,
+   "plazo": "2027-02-02",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AeVNL8FhfLH9pbnDwlaUlg%3D%3D",
+   "cpv": [
+    "45246200",
+    "45247100",
+    "45221100"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-31"
+  },
+  {
+   "titulo": "Suministro, instalación y puesta en funcionamiento de un sistema de monitorización multiparamétrico para los Servicios de Urgencias y UVI del Hospital Universitario de Cabueñes, Área de Salud III Oriente del Servicio de Salud del Principado de Asturias",
+   "organismo": "Gerencia del Área Sanitaria V - Gijón del Servicio de Salud del Principado de Asturias",
+   "lugar": "Gijón, Asturias",
+   "importe": 392561.99,
+   "plazo": "2027-02-05",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FsGyE82wu%2Fxt5r0ngvMetA%3D%3D",
+   "cpv": [
+    "33195000",
+    "33195000",
+    "33195000"
+   ],
+   "estado": "PUB",
+   "publicado": "2026-12-31"
   },
   {
    "titulo": "OC-O-26004; 51.1069/26 Estabilización del talud en la autovía A-8 en el pk 454+500 (Querúas). Provincia de Asturias.38-O-50175",
